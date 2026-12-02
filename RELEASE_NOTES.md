@@ -8,7 +8,7 @@
 
 | 파일 | 크기 | SHA-256 |
 |---|---|---|
-| `GundamMusouSpecial_PS2_KOR_Patch_v1.0_xdelta.zip` | 1.5 MB | `e0352ac2eb782b12b29561b1f44aa6e94c337efeaf5c2d2680e965b0f1f18241` |
+| `GundamMusouSpecial_PS2_KOR_Patch_v1.0_xdelta.zip` | 1.5 MB | `33409eb35e63c2a75505e3516f4d52573116d151398e1b2fef78843d39627ae3` |
 
 - 원본과의 차이(xdelta)만 담은 패처입니다. 손대지 않은 일본판 원본이 필요합니다.
 - 제작·시험에 쓴 원본 ISO MD5: `272f92d0dbf66a88c4f5fe97f35a0329`
